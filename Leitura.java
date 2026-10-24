@@ -1,4 +1,4 @@
-// Pedro Lucas Sales Larini RA:2767147
+// Pedro Lucas Sales Larini
 import java.io.InputStreamReader;
 import java.io.BufferedReader;
 import java.io.IOException;

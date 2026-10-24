@@ -1,5 +1,5 @@
 // Administrador.java
-// seus nomes: Pedro Lucas Sales Larini RA:2767147
+// seus nomes: Pedro Lucas Sales Larini
 public class Administrador extends Pessoa {
     private String cargo;
     private int nivelAcesso;

@@ -1,5 +1,5 @@
 // Jogador.java
-// seus nomes: Pedro Lucas Sales Larini RA:2767147
+// seus nomes: Pedro Lucas Sales Larini
 public class Jogador extends Pessoa {
     private String preferencias;
     private String biografia;

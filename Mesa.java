@@ -1,5 +1,5 @@
 // Arquivo: Mesa.java
-// seus nomes: Pedro Lucas Sales Larini RA:2767147
+// seus nomes: Pedro Lucas Sales Larini
 
 import java.time.DayOfWeek;
 import java.util.ArrayList;

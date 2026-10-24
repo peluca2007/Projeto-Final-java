@@ -1,4 +1,4 @@
-//Pedro Lucas Sales Larini RA:2767147
+//Pedro Lucas Sales Larini
 import java.util.List;
 import java.time.DayOfWeek; // Precisa importar
 

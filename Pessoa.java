@@ -1,5 +1,5 @@
 // Pessoa.java
-// seus nomes: Pedro Lucas Sales Larini RA:2767147
+// seus nomes: Pedro Lucas Sales Larini
 public abstract class Pessoa {
     private String cpf;
     private String nome;

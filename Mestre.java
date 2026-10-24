@@ -1,5 +1,5 @@
 // Mestre.java
-// seus nomes: Pedro Lucas Sales Larini RA:2767147
+// seus nomes: Pedro Lucas Sales Larini
 public class Mestre extends Pessoa {
     private String experiencia;
     private String sistemasPreferidos;

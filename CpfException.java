@@ -1,4 +1,4 @@
-// Pedro Lucas Sales Larini RA:2767147
+// Pedro Lucas Sales Larini
 
 // Classe de exceção customizada para erros relacionados ao CPF
 public class CpfException extends Exception {
